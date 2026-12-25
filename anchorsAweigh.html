@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Anchors Aweigh</title>
+        <link rel="stylesheet" href="anchorsAweigh.css">
+    </head>
+    <body>
+        <nav class="topbar-nav">
+            <a href="website.html" class="businessName">Museum Consultant</a>
+            <a href="website.html">Home</a>
+            <div class="nav-dropdown">
+                <a href="museumExhibits.html">Museum Exhibits</a>
+                <div class="dropdown-menu">
+                    <a href="completedProjects.html">Completed Projects</a>
+                    <a href="inProgressProjects.html">In Progress Projects</a>
+                </div>
+            </div>
+            <div class="nav-dropdown">
+                <a href="collectionManagement.html">Collection Management</a>
+                <div class="dropdown-menu">
+                    <a href="swansboroHeritage.html">Swansboro Heritage</a>
+                </div>
+            </div>
+            <div class="nav-dropdown more-dropdown">
+                <a href="more.html">More</a>
+                <div class="dropdown-menu">
+                    <a href="clientList.html">Client List</a>
+                    <a href="contactMe.html">Contact Me</a>
+                </div>
+            </div>
+            <form class="searchbar" role="search" action="#" method="get">
+                <input class="searchbar-input" type="search" name="q" placeholder="Search" aria-label="Search the site" autocomplete="off">
+                <button class="searchbar-button" type="button" aria-label="Search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+                    </svg>
+                </button>
+                <div class="search-results" hidden></div>
+            </form>
+        </nav>
+        <h1 class="swansboroProject">Anchors Aweigh: Life on a Ship</h1>
+        <h2 class="time">Completed</h2>
+        <figure class="projectPhotos">
+            <img src="images/Anchors Aweigh.jpg" alt="Anchors Aweigh exhibit case">
+            <img src="images/Anchor Aweigh 2.jpg" alt="Navigation tools, mess tray, and battle lantern in Anchors Aweigh">
+            <img src="images/Anchors Aweigh 3.jpg" alt="Hats, training books, and photographs in Anchors Aweigh">
+        </figure>
+        <h2 class="projectDescriptionTitle">Project Descriptions:</h2>
+        <p class="projectDescription">
+            Anchors Aweigh: Life on a Ship is a display at the Carolina Museum of the Marine about everyday Navy life. I placed uniforms, a life vest, navigation tools, a battle lantern, and mess objects so visitors can see how sailors dressed, ate, and worked at sea. Labels and a small reading area help connect the objects to life aboard ship.
+        </p>
+        <div class="projectClear"></div>
+         <nav class="bottombar-nav">
+            <img src="images/instaLogo.png" class="instagram" alt="Instagram">
+            <img src="images/GmailLogo.png" class="gmail" alt="Gmail">
+            <img src="images/linkedInLogo.png" class="linkedin" alt="LinkedIn">
+         </nav>
+        <script src="search.js"></script>
+    </body>
+</html>
