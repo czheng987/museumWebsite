@@ -329,6 +329,7 @@ a:hover {
 }
 
 .resumeButton {
+    display: inline-block;
     background-color: #35575b;
     color: #f4f7f6;
     font-family: sans-serif;
@@ -339,11 +340,15 @@ a:hover {
     margin-left: 50px; /* Add some space between the buttons */
     letter-spacing: 0.03em;
     box-shadow: 0 2px 8px rgba(47, 74, 78, 0.22);
-    transition: background-color 0.2s ease, transform 0.15s ease;
+    transition: background-color 0.2s ease, transform 0.15s ease, color 0.2s ease;
+    text-decoration: none;
+    box-sizing: border-box;
 }
 
-.resumeButton:hover {
+.resumeButton:hover,
+a.resumeButton:hover {
     background-color: #4d6e6b;
+    color: #f4f7f6;
     cursor: pointer;
     transform: translateY(-1px);
 }
@@ -418,5 +423,25 @@ p.email a {
     opacity: 0.88;
     transform: translateY(-1px);
 }
+
+.bottombar-nav a.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    text-decoration: none;
+}
+
+.bottombar-nav a.social-link:hover,
+.bottombar-nav a.social-link:focus-visible {
+    color: inherit;
+}
+
+.bottombar-nav a.social-link:focus-visible {
+    outline: 2px solid #c4b49a;
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
 
 
