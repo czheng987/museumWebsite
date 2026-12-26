@@ -528,6 +528,20 @@ a:hover {
     background-color: #faf8f4;
 }
 
+@media (max-width: 720px) {
+    .projectPhotos {
+        float: none;
+        width: min(380px, calc(100% - 32px));
+        margin: 8px auto 20px;
+    }
+
+    .projectDescriptionTitle,
+    .projectDescription {
+        padding-left: clamp(16px, 6vw, 40px);
+        padding-right: clamp(16px, 6vw, 40px);
+    }
+}
+
 .projectClear {
     clear: both;
 }
