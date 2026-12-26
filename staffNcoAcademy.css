@@ -528,8 +528,45 @@ a:hover {
     background-color: #faf8f4;
 }
 
+@media (max-width: 720px) {
+    .projectPhotos {
+        float: none;
+        width: min(380px, calc(100% - 32px));
+        margin: 8px auto 20px;
+    }
+
+    .projectDescriptionTitle,
+    .projectDescription {
+        padding-left: clamp(16px, 6vw, 40px);
+        padding-right: clamp(16px, 6vw, 40px);
+    }
+}
+
 .projectClear {
     clear: both;
+}
+
+.projectShowcase {
+    clear: both;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 18px;
+    width: min(1100px, 100%);
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 8px auto 48px;
+    padding: 8px clamp(16px, 4vw, 48px) 16px;
+}
+
+.projectShowcase img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 3px solid #e4d8c8;
+    box-shadow: 0 10px 28px rgba(47, 74, 78, 0.22);
+    background-color: #faf8f4;
 }
 
 /*HOME SECTION*/
